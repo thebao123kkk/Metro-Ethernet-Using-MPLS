@@ -1,0 +1,4 @@
+label,src,dst,dst_ip,bw_limit_mbps,throughput_mbps,delay_ms,jitter_ms,loss_pct
+br1-1,PC1,PC2,10.1.1.2,300,247.3,1.234,0.082,0.0
+br1-2,PC1,A1H1,10.2.10.1,300,198.7,3.456,0.315,0.5
+br1-3,PC1,LS1S1,10.3.100.1,300,221.5,4.789,0.524,1.0
